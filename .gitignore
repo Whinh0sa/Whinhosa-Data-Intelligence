@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*$py.class
+network_data.db
+.env
+.venv
+venv/
+ENV/
+build/
+dist/
+*.spec
